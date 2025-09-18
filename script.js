@@ -1,5 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const userLang = localStorage.getItem('language') || 'ko';
+    const params = new URLSearchParams(window.location.search);
+    const langFromURL = params.get('lang');
+    const userLang = langFromURL || localStorage.getItem('language') || 'ko';
     changeLanguage(userLang);
 });
 
@@ -8,12 +10,12 @@ function changeLanguage(lang) {
     localStorage.setItem('language', lang);
 
     // Hide all language-specific elements
-    document.querySelectorAll('[lang]').forEach(el => {
+    document.body.querySelectorAll('[lang]').forEach(el => {
         el.style.display = 'none';
     });
 
     // Show elements for the selected language
-    document.querySelectorAll(`[lang="${lang}"]`).forEach(el => {
+    document.body.querySelectorAll(`[lang="${lang}"]`).forEach(el => {
         el.style.display = 'block';
     });
 
