@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Couponager - 쿠폰 관리의 새로운 방법</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Couponager</div>
+            <div class="language-selector">
+                <button onclick="changeLanguage('ko')">한국어</button>
+                <button onclick="changeLanguage('en')">English</button>
+                <button onclick="changeLanguage('ja')">日本語</button>
+                <button onclick="changeLanguage('zh')">中文</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div lang="ko">
+                <h1>쿠폰 관리, 이제 Couponager와 함께하세요</h1>
+                <p>흩어져 있는 쿠폰들을 한 곳에서 똑똑하게 관리하세요. 바코드 스캔, 유효기간 알림 등 편리한 기능을 제공합니다.</p>
+                <a href="#" class="cta-button">Google Play에서 다운로드</a>
+            </div>
+            <div lang="en" style="display:none;">
+                <h1>Manage Your Coupons Smartly with Couponager</h1>
+                <p>Keep all your scattered coupons in one place. Enjoy convenient features like barcode scanning and expiration date reminders.</p>
+                <a href="#" class="cta-button">Download on Google Play</a>
+            </div>
+            <div lang="ja" style="display:none;">
+                <h1>クーポン管理、これからはCouponagerと共に</h1>
+                <p>散らばっているクーポンを一箇所でスマートに管理しましょう。バーコードスキャン、有効期限通知など便利な機能を提供します。</p>
+                <a href="#" class="cta-button">Google Playでダウンロード</a>
+            </div>
+            <div lang="zh" style="display:none;">
+                <h1>优惠券管理，现在就与 Couponager 一起</h1>
+                <p>在一个地方智能管理您分散的优惠券。我们提供条形码扫描、有效期提醒等便捷功能。</p>
+                <a href="#" class="cta-button">在 Google Play 上下载</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jijilabs. All rights reserved.</p>
+        <a href="privacy.html" id="privacy-link-ko">개인정보처리방침</a>
+        <a href="privacy.html" id="privacy-link-en" style="display:none;">Privacy Policy</a>
+        <a href="privacy.html" id="privacy-link-ja" style="display:none;">プライバシーポリシー</a>
+        <a href="privacy.html" id="privacy-link-zh" style="display:none;">隐私政策</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개인정보처리방침 - Couponager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Couponager</a></div>
+            <div class="language-selector">
+                <button onclick="changeLanguage('ko')">한국어</button>
+                <button onclick="changeLanguage('en')">English</button>
+                <button onclick="changeLanguage('ja')">日本語</button>
+                <button onclick="changeLanguage('zh')">中文</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="privacy-content">
+        <div lang="ko">
+            <h1>개인정보처리방침</h1>
+            <p>최종 수정일: 2025년 9월 18일</p>
+            
+            <h2>1. 수집하는 개인정보</h2>
+            <p>Couponager는 다음 정보를 사용자의 기기 내에만 저장하며, 외부 서버로 전송하지 않습니다(쿠폰 공유 기능 사용 시 제외).</p>
+            <ul>
+                <li>쿠폰 정보: 쿠폰 번호, 이미지, 유효기간 등 사용자가 직접 입력한 정보</li>
+                <li>카메라 접근: 바코드 스캔 기능을 위해 카메라에 접근하지만, 이미지를 별도로 저장하거나 전송하지 않습니다.</li>
+            </ul>
+
+            <h2>2. 정보의 사용</h2>
+            <p>수집된 정보는 쿠폰 관리, 유효기간 알림 등 앱의 핵심 기능을 제공하기 위해서만 사용됩니다.</p>
+
+            <h2>3. 정보의 공유</h2>
+            <p>사용자가 명시적으로 쿠폰 공유 기능을 사용할 경우, 선택된 쿠폰 정보가 MQTT 브로커를 통해 다른 사용자에게 전송될 수 있습니다. 그 외의 경우, 어떤 개인정보도 제3자와 공유하지 않습니다.</p>
+
+            <h2>4. 문의</h2>
+            <p>개인정보 관련 문의는 아래 이메일로 연락주시기 바랍니다: contact@jijilabs.com</p>
+        </div>
+
+        <div lang="en" style="display:none;">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: September 18, 2025</p>
+
+            <h2>1. Information We Collect</h2>
+            <p>Couponager stores the following information only on your device and does not transmit it to external servers (except when using the coupon sharing feature):</p>
+            <ul>
+                <li>Coupon Information: Information you enter directly, such as coupon numbers, images, and expiration dates.</li>
+                <li>Camera Access: We access your camera for the barcode scanning feature, but we do not save or transmit the images separately.</li>
+            </ul>
+
+            <h2>2. Use of Information</h2>
+            <p>The collected information is used solely to provide the core features of the app, such as coupon management and expiration date notifications.</p>
+
+            <h2>3. Sharing of Information</h2>
+            <p>If you explicitly use the coupon sharing feature, the selected coupon information may be sent to other users via an MQTT broker. Otherwise, we do not share any personal information with third parties.</p>
+
+            <h2>4. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at: contact@jijilabs.com</p>
+        </div>
+
+        <div lang="ja" style="display:none;">
+            <h1>プライバシーポリシー</h1>
+            <p>最終更新日: 2025年9月18日</p>
+
+            <h2>1. 収集する個人情報</h2>
+            <p>Couponagerは、以下の情報をお客様のデバイス内にのみ保存し、外部サーバーには送信しません（クーポン共有機能利用時を除く）。</p>
+            <ul>
+                <li>クーポン情報：お客様が直接入力したクーポン番号、画像、有効期限などの情報</li>
+                <li>カメラアクセス：バーコードスキャン機能のためにカメラにアクセスしますが、画像を別途保存または送信することはありません。</li>
+            </ul>
+
+            <h2>2. 情報の利用</h2>
+            <p>収集された情報は、クーポン管理、有効期限通知など、アプリの核心的な機能を提供するためにのみ使用されます。</p>
+
+            <h2>3. 情報の共有</h2>
+            <p>ユーザーが明示的にクーポン共有機能を使用する場合、選択されたクーポン情報がMQTTブローカーを介して他のユーザーに送信されることがあります。それ以外の場合、個人情報を第三者と共有することはありません。</p>
+
+            <h2>4. お問い合わせ</h2>
+            <p>個人情報に関するお問い合わせは、以下のメールアドレスまでご連絡ください: contact@jijilabs.com</p>
+        </div>
+
+        <div lang="zh" style="display:none;">
+            <h1>隐私政策</h1>
+            <p>最后更新日期：2025年9月18日</p>
+
+            <h2>1. 我们收集的信息</h2>
+            <p>Couponager 仅将以下信息存储在您的设备上，不会将其传输到外部服务器（使用优惠券共享功能时除外）：</p>
+            <ul>
+                <li>优惠券信息：您直接输入的优惠券号码、图片、有效期等信息。</li>
+                <li>相机访问：我们为条形码扫描功能访问您的相机，但我们不会单独保存或传输图像。</li>
+            </ul>
+
+            <h2>2. 信息的使用</h2>
+            <p>收集的信息仅用于提供应用程序的核心功能，例如优惠券管理和到期日期通知。</p>
+
+            <h2>3. 信息共享</h2>
+            <p>如果您明确使用优惠券共享功能，所选的优惠券信息可能会通过MQTT代理发送给其他用户。在其他情况下，我们不会与任何第三方共享任何个人信息。</p>
+
+            <h2>4. 联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问，请通过以下方式与我们联系：contact@jijilabs.com</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jijilabs. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
